@@ -18,7 +18,7 @@ An AI guide named Rae asks only the questions that could change your decision, t
 `Next.js` `React` `Supabase` `Mapbox` `Claude API (pulling listing details & Rae (Chatbot))` `Tailwind`
 
 ## Also worth a look
-- - **[Aidan Nikki](https://github.com/aidanm20/aidanNikki) · [Visit the site](https://www.aidannikki.com)**: my personal blog site. `Astro`
+- **[Aidan Nikki](https://github.com/aidanm20/aidanNikki) · [Visit the site](https://www.aidannikki.com)**: my personal blog site. `Astro`
 - **[Reimagining Belonging](https://github.com/aidanm20/Reimagining-Belonging)**: an interactive, scroll-driven story with maps and data visuals. `Mapbox` `Javascript` `Node` `Express` `MongoDB`
 
 ## Tools I use
